@@ -1,11 +1,5 @@
-# Invoice Contract OCR Manager
-
-[![CI](https://github.com/ze618863-commits/invoice-contract-ocr-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/ze618863-commits/invoice-contract-ocr-manager/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/ze618863-commits/invoice-contract-ocr-manager/actions/workflows/codeql.yml/badge.svg)](https://github.com/ze618863-commits/invoice-contract-ocr-manager/actions/workflows/codeql.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/ze618863-commits/invoice-contract-ocr-manager)](https://github.com/ze618863-commits/invoice-contract-ocr-manager/releases)
-
-Invoice Contract OCR Manager is a local-first document processing application for importing invoices, contracts, receipts, delivery notes, and related business documents. It provides OCR extraction, document classification, structured archiving, duplicate detection, and ledger export workflows through a FastAPI backend and a React/Vite frontend.
+Ledgerlens
+ is a local-first document processing application for importing invoices, contracts, receipts, delivery notes, and related business documents. It provides OCR extraction, document classification, structured archiving, duplicate detection, and ledger export workflows through a FastAPI backend and a React/Vite frontend.
 
 The project is designed for teams that need an offline-friendly workflow for scanning, reviewing, correcting, and archiving business documents without sending files to a hosted SaaS product.
 
@@ -98,9 +92,6 @@ Do not commit `config.json`, local archives, uploaded documents, SQLite database
 
 This project is intended to run locally. Documents, OCR text, local databases, and Excel ledgers can contain confidential business information. Before publishing forks, issues, screenshots, or test fixtures, remove company names, invoice numbers, tax identifiers, addresses, signatures, and payment information.
 
-## Open-source status
-
-This repository is prepared for open-source release with an MIT license. The current codebase is local-first and does not require hosted infrastructure. Contributions that improve OCR accuracy, i18n, test coverage, packaging, and security hardening are welcome.
 
 ## Security and maintenance
 
@@ -114,9 +105,6 @@ The repository includes CI, CodeQL analysis, Dependabot configuration, issue tem
 - Improve typed API schemas and database migrations.
 - Package the desktop launcher for easier installation.
 
-## License
-
-This project is released under the MIT License. See [LICENSE](LICENSE) for details.
 
 ## Project Documentation
 

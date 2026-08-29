@@ -1,6 +1,6 @@
 # Roadmap
 
-This roadmap describes the near-term direction for Invoice Contract OCR Manager. The project is intentionally scoped as a local-first, open-source document automation tool for invoices, contracts, and related business records.
+This roadmap describes the near-term direction for Ledgerlens. The project is intentionally scoped as a local-first, open-source document automation tool for invoices, contracts, and related business records.
 
 ## v0.1.x - Open-source stabilization
 
